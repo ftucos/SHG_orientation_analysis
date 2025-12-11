@@ -6,7 +6,11 @@ The goal is to validate that `orientationpy` produces comparable results to `Ori
 
 ## Key Findings & Differences
 
-While the results between the two tools are largely consistent, there are two critical differences to be aware of:
+While the results between the two tools are largely consistent.
+
+![test-orientation-orientation_comparison](reports/test-orientation-orientation_comparison.png)
+
+There are two critical differences to be aware of:
 
 1.  **Directionality vs. Coherency**:
     *   `orientationpy` replaces the concept of "coherency" used in OrientationJ with a **"directionality"** parameter. It is not just a terminology change, but also a different mathematical approach that leads to different results.
