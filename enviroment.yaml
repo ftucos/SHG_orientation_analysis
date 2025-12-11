@@ -1,0 +1,13 @@
+name: orientationpy
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - tifffile
+  - matplotlib
+  - numpy
+  - ipython
+  - ipykernel
+  - pip:
+    - orientationpy==0.3.1
+prefix: /Users/tucos/miniforge3/envs/orientationpy
