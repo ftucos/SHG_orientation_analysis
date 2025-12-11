@@ -1,0 +1,5 @@
+epsilon = 0.001 (default)
+sigma = 5 pixel
+Gradient = Gaussian
+
+OrientationJ version 2.0.7
